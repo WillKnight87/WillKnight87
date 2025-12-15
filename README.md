@@ -1,5 +1,19 @@
-## Hi there 👋
+## 👋 Hi, I'm WillKnight87!
 
+## Introduction
+AI-native creative technologist building data-driven and generative AI projects.
+
+## 🛠️ Tech Stack & Toolkit
+* Python
+* pandas, Matplotlib
+* Cursor / AI tools (AI-Assisted Development)
+* Git, GitHub
+
+## 🎯 Looking For
+Open to entry-level Data Analyst / Data Scientist roles.
+
+## 🔗 Connect
+* LinkedIn: https://linkedin.com/in/willbarbosa
 <!--
 **WillKnight87/WillKnight87** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
